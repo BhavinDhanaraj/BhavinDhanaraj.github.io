@@ -45,7 +45,7 @@ The idea is to deliberately practice staying with tasks that don't provide insta
 
 ### The Brain Is Not a Computer
 
-The brain is more like a computer — the more load you give it, the slower it becomes.
+The brain works more like a computer but isn't a computer— the more load you give it, the slower it becomes.
 
 Thinking is good, but overthinking is bad. Loading the brain with lots of information can make it feel slower, since it is not designed by nature to handle such complex bombardment of thoughts continuously.
 
